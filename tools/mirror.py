@@ -1,7 +1,7 @@
 # /// script
 # requires-python = ">=3.12"
 # dependencies = [
-#   "packaging>=26.3",
+#   "packaging>=26.4",
 #   "urllib3>=2.8.0",
 # ]
 # ///
