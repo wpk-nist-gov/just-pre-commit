@@ -1,7 +1,7 @@
 [build-system]
 build-backend = "uv_build"
 requires = [
-    "uv-build>=0.13.14,<0.14.0",
+    "uv-build>=0.13.15,<0.14.0",
 ]
 
 [project]
@@ -399,7 +399,7 @@ pip-deps = [
     "pyright>=1.1.414",
     # sync-pyproject-min-versions: ignore[rooster]
     "rooster>=0.1.1",
-    "rust-just>=1.59.0",
+    "rust-just>=1.60.0",
     "twine>=7.0.0",
     "ty>=1.4.0",
 ]
