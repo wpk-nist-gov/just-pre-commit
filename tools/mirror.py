@@ -2,7 +2,7 @@
 # requires-python = ">=3.12"
 # dependencies = [
 #   "packaging>=26.4",
-#   "urllib3>=2.8.0",
+#   "urllib3>=2.8.1",
 # ]
 # ///
 """Update just-pre-commit to the latest version of just."""
