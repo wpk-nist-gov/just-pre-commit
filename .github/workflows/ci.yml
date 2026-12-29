@@ -263,9 +263,5 @@ jobs:
       - name: Decide whether the needed jobs succeeded or failed
         uses: re-actors/alls-green@v1.3.0
         with:
-<<<<<<< before updating
-          allowed-skips: "pinact,typecheck,test,coverage,zizmor"
-=======
           allowed-skips: "verify-actions-lock,typecheck,test,coverage,docs,zizmor"
->>>>>>> after updating
           jobs: ${{ toJSON(needs) }}
